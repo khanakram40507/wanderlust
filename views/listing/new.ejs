@@ -1,0 +1,62 @@
+<% layout('layouts/boilerplate') %>
+
+<div class="row mt-2">
+    <div class="col-8 offset-2">
+        <h1>Create New Listing</h1>
+        <form method="post" action="/listing" novalidate class="needs-validation">
+            
+                    <div>
+                        <label for="title" class="form-label"></label>
+                        <input type="text" name="title" placeholder="Title" class="form-control" required>
+                        <div class="valid-feedback">Title looks good</div>
+                    </div>
+
+                    <br>
+
+                    <div>
+                        <label for="description" class="form-control"></label>
+                        <textarea name="description" placeholder="Description" class="form-control" required></textarea>
+                        <div class="invalid-feedback"> Please enter short discription   </div>
+                    </div>
+
+                    <br>
+
+                    <div>
+                        <label for="image" class="form-label">image link </label>
+                        <input type="text" name="image" placeholder="Image URL" class="form-control">
+                    </div>
+                
+
+                <br>
+
+                <div>
+                    <label for="price" class="form-label"></label>
+                    <input type="number" name="price" placeholder="Price" class="form-control" required>
+                    <div class="invalid-feedback"> please enter the Price </div>
+                </div>
+
+                <br>
+
+                <div>
+                    <label for="location" class="form-label"></label>
+                    <input type="text" name="location" placeholder="Location" class="form-control" required>
+                    <div class="invalid-feedback"> Please enter the location</div>
+                </div>
+
+                <br>
+
+                <div>
+                    <label for="country" class="form-label"></label>
+                    <input type="text" name="country" placeholder="Country" class="form-control">
+                </div>
+                <br>
+                <button type="submit" class="btn btn-dark">add</button>
+                </div>
+               
+            </div>
+             <br> <br>
+        </form>
+    </div>
+</div>
+        
+
